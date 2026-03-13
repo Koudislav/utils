@@ -1,0 +1,8 @@
+{block content}
+	<h1 n:block=title>Hash</h1>
+	{control hashForm}
+	{if !empty($hashedValue)}
+		<p>Hash of <code>{$input}</code> is</p>
+		<p><code style="background:lightgray;">{$hashedValue}</code></p>
+	{/if}
+{/block}
